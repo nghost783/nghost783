@@ -1,6 +1,6 @@
 # Abdullah Alomari
 
-I’m seeking an internship in artificial intelligence or machine learning, with a focus on applied AI and workflow automation.
+I’m seeking an internship in artificial intelligence, machine learning, data science, or data analysis. My project experience includes applied AI and n8n workflow automation.
 
 ## Selected projects
 
