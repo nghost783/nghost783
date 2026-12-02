@@ -10,9 +10,9 @@ I am a Computer Science student at Imam Mohammad Ibn Saud Islamic University in 
 
 | Project | Overview | My contribution |
 | --- | --- | --- |
-| **MIRSAD — AI-powered digital forensics** | AI-assisted digital evidence analysis and investigative decision support. | Competitive research, solution development, and technical presentations as part of the team. |
-| **Nawa AI — Automated competitor research** | AI-powered workflows for gathering and filtering competitor research. | n8n workflow automation, improving data filtering, and preparing the project demonstration. |
-| **Raseed — Pharmacy inventory dashboard** | Arabic-language inventory analytics dashboard with stock monitoring, reorder alerts, filtering, and CSV export. | Inventory dashboard project using demonstration data and browser-based local storage. |
+| **MIRSAD AI-powered digital forensics** | AI-assisted digital evidence analysis and investigative decision support. | Competitive research, solution development, and technical presentations as part of the team. |
+| **Nawa AI  Automated competitor research** | AI-powered workflows for gathering and filtering competitor research. | n8n workflow automation, improving data filtering, and preparing the project demonstration. |
+| **Raseed Pharmacy inventory dashboard** | Arabic-language inventory analytics dashboard with stock monitoring, reorder alerts, filtering, and CSV export. | Inventory dashboard project using demonstration data and browser-based local storage. |
 
 Project source repositories are currently private. The summaries above describe project experience without disclosing confidential implementation details.
 
